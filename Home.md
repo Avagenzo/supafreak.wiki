@@ -1,3 +1,5 @@
 Welcome to the supafreak wiki!
 
-Icons: [icons](https://material.io/resources/icons/?icon=settings&style=baseline)
+[icons](https://material.io/resources/icons/?icon=settings&style=baseline)
+
+[RSS Heise](https://www.heise.de/news-extern/news.html)
